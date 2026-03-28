@@ -3,5 +3,4 @@
 
 Bem vindo, me chamo Allan.
 
-- Analista de testes/QA Engineer at Atomic Solutions
-- Atualmente estudando automação de testes.
+- Analista de testes/QA Engineer at CI&T
