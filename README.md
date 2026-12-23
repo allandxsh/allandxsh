@@ -4,3 +4,4 @@
 Bem vindo, me chamo Allan.
 
 - Analista de testes/QA Engineer at CI&T
+Criei o www.soulforgeidle.com
